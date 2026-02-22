@@ -1,0 +1,94 @@
+body {
+    /* background-color: blue; */
+    width: 80%;
+    border: 2px solid red;
+    margin: auto;
+    padding: 10px;
+    font-family: sans-serif;
+}
+/* head part */
+.head {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+}
+.info {
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+}    
+.motto {
+    display: flex;
+    justify-content: center;
+}
+.gmail {
+    display: flex;
+    justify-content: center;
+}
+
+.studimg {
+    border: 2px solid black;
+    padding: 100px;
+}
+
+/* form */
+.studfset {
+    border: 2px solid black;
+}
+.lform {
+    display: flex;
+    align-items: center;
+}
+
+/* table */
+.tab {
+    display: flex;
+    justify-content: center;
+    padding: auto;
+    height: 600px;
+    flex-direction: column;
+
+}
+.report {
+    display: flex;
+    justify-content: center;
+}
+table, tr, td, th {
+    border: 2px solid black;
+    border-collapse: collapse;
+}
+.tb1head {
+    padding: auto;
+}
+.trs {
+    height: 10px;
+}
+.table1 {
+    width: 100%;
+    height: 80%;
+    padding: auto;
+}
+
+.subj {
+    width: 40%;
+}
+
+/* ratings */
+.ratings {
+    justify-content: space-between;
+    display: flex;
+    flex-direction: row;
+}
+.rskeys {
+    display: flex;
+    flex-direction: column;
+    border: 2px solid black;
+}
+
+
+.datessig {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 90%;
+}
